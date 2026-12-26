@@ -29,6 +29,8 @@ The theory behind this approach is in [these notes (PDF)](https://github.com/ame
 
 In the example house of [this guide](/emhass_coordinated_planning.html), an EV, a battery and a heater share an old garage wire that can't carry everything at once. Three separate EMHASS installations, in the house, the garage and the shed, plan the night together and keep that wire within its rating.
 
+[![Line diagram of the example house, garage and shed, each with its own EMHASS, sharing one old garage wire](/assets/img/coordinated-home.svg)](/assets/img/coordinated-home.svg)
+
 The devices don't all have to run EMHASS. The [draft API and schemas](https://github.com/davidusb-geek/emhass/blob/master/src/emhass/static/participant-api/participant-api.v1.json) are open, so a manufacturer can implement them, help refine them, and keep its own optimizer private. The coordinator asks only, "What would you do at these prices?"
 
 Today this works within a home. The neighborhood, the transformer and the virtual power plant are still the dream.

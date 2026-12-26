@@ -7,6 +7,11 @@ description: Notes, papers and interactive tools on energy systems, optimization
 # Anything that is not a Markdown note in this folder — PDFs, standalone tools —
 # is listed by hand here. Add an entry and it appears below.
 extras:
+  - title: Coordinated Planning in EMHASS
+    subtitle: A setup guide to planning a home as separate devices whose plans agree at the meter and behind every panel and breaker, with a worked example house and a demo that needs no hardware.
+    url: /emhass_coordinated_planning.html
+    date: December 2026
+    tag: Guide
   - title: Smart Home Energy Optimizer
     subtitle: Batteries, water heater and heat pump scheduled together against solar output, tariffs and grid limits by Dantzig–Wolfe decomposition, with a certified gap to the optimum, or by ADMM for comparison. Drag the prices, household load and hot-water draw to set your own. Runs entirely in the browser.
     url: /multi_device_optimizer_standalone.html
