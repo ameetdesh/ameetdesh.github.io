@@ -25,7 +25,7 @@ One small step in that direction is now part of [EMHASS](https://github.com/davi
 
 Each device makes its own plan. A coordinator makes the plans agree, within the limits of the meter, panels and breakers, and reports how much of the saving each device earned.
 
-The method is described in [these notes (PDF)](https://github.com/ameetdesh/home-energy-optimizer/blob/main/docs/theory.pdf), part of the open source [home-energy-optimizer](https://pypi.org/project/home-energy-optimizer/) package.
+The method is described in [these notes (PDF)](https://github.com/ameetdesh/home-energy-optimizer/blob/main/docs/theory.pdf).
 
 In the example house of [this guide](/emhass_coordinated_planning.html), an EV, a battery and a heater share an old garage wire that can't carry everything at once. Three separate EMHASS installations, in the house, the garage and the shed, plan the night together and keep that wire within its rating.
 
