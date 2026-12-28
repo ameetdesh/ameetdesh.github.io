@@ -21,20 +21,20 @@ I have a dream that one day the holy ghosts in our machines will learn our needs
 
 ## A small offering
 
-Toward that dream, I helped build federated optimization into [EMHASS](https://github.com/davidusb-geek/emhass), a popular open source energy optimizer for Home Assistant. It can run on a Raspberry Pi, and it helps your EV, thermostat, HVAC and battery play nice.
+One small step in that direction is now part of [EMHASS](https://github.com/davidusb-geek/emhass), an open source energy optimizer for Home Assistant: federated optimization. It can run on a Raspberry Pi, and it plans an EV, thermostat, HVAC and battery together.
 
-Each device makes its own plan. A coordinator makes the plans agree, within the limits of your meter, panels and breakers, and reports how much of the saving each device earned.
+Each device makes its own plan. A coordinator makes the plans agree, within the limits of the meter, panels and breakers, and reports how much of the saving each device earned.
 
-The theory behind this approach is in [these notes (PDF)](https://github.com/ameetdesh/home-energy-optimizer/blob/main/docs/theory.pdf), part of my open source [home-energy-optimizer](https://pypi.org/project/home-energy-optimizer/) package.
+The method is described in [these notes (PDF)](https://github.com/ameetdesh/home-energy-optimizer/blob/main/docs/theory.pdf), part of the open source [home-energy-optimizer](https://pypi.org/project/home-energy-optimizer/) package.
 
 In the example house of [this guide](/emhass_coordinated_planning.html), an EV, a battery and a heater share an old garage wire that can't carry everything at once. Three separate EMHASS installations, in the house, the garage and the shed, plan the night together and keep that wire within its rating.
 
 [![Line diagram of the example house, garage and shed, each with its own EMHASS, sharing one old garage wire](/assets/img/coordinated-home.svg)](/assets/img/coordinated-home.svg)
 
-The devices don't all have to run EMHASS. The [draft API and schemas](https://github.com/davidusb-geek/emhass/blob/master/src/emhass/static/participant-api/participant-api.v1.json) are open, so a manufacturer can implement them, help refine them, and keep its own optimizer private. The coordinator asks only, "What would you do at these prices?"
+Not every device has to run EMHASS. The [draft API and schemas](https://github.com/davidusb-geek/emhass/blob/master/src/emhass/static/participant-api/participant-api.v1.json) are open, so a manufacturer can implement them, help refine them, and keep its own optimizer private. The coordinator only asks each one what it would do at a given set of prices.
 
-Today this works within a home. The neighborhood, the transformer and the virtual power plant are still the dream.
+Today this works within a single home. Neighborhoods, transformers and virtual power plants are still ahead.
 
-My heartfelt thanks to [David Hernandez Torres](https://www.linkedin.com/in/david-hernandez-torres-48b7305a/), who created EMHASS and welcomed this work into it.
+Thanks to [David Hernandez Torres](https://www.linkedin.com/in/david-hernandez-torres-48b7305a/), who created EMHASS and welcomed this work into it.
 
-**[See how it works, and try it without any hardware](/emhass_coordinated_planning.html).** If you build batteries, chargers or thermostats, come join the dance.
+The [guide](/emhass_coordinated_planning.html) covers the setup and includes a demo that needs no hardware. Corrections and improvements are welcome, especially from people who build batteries, chargers and thermostats.
