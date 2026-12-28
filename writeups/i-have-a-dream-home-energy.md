@@ -1,10 +1,10 @@
 ---
 layout: default
 title: "A dream of home energy devices that plan together"
-subtitle: "And a small open source step toward it: federated optimization in EMHASS"
+subtitle: "And a small open source step toward it: federated optimization in Home Assistant"
 date: 2026-12-26
 permalink: /writeups/i-have-a-dream-home-energy/
-description: "A dream of home energy devices that plan together, and a small open source step toward it: federated optimization in EMHASS."
+description: "A dream of home energy devices that plan together, and a small open source step toward it: federated optimization in Home Assistant."
 ---
 
 *With humility, and a debt to Dr. Martin Luther King Jr., who taught the world how to dream out loud.*
